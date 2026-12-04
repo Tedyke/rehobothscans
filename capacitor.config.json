@@ -1,0 +1,13 @@
+{
+  "appId": "com.rehobothsematenda.scanner",
+  "appName": "R&S Statement Scanner",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "server": {
+    "cleartext": false
+  },
+  "android": {
+    "allowMixedContent": false,
+    "webContentsDebuggingEnabled": false
+  }
+}
