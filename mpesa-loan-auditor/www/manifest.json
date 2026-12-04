@@ -1,0 +1,8 @@
+{
+  "name": "Rehoboth & Sematenda Statement Scanner",
+  "short_name": "R&S Scanner",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#064e3b",
+  "theme_color": "#065f46"
+}
